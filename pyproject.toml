@@ -1,6 +1,6 @@
 [project]
 name = "ComfyUI-NvidiaCaptioner"
-description = ""
+description = "A ComfyUI node for generating rich, detailed captions for images using NVIDIA's vision models. Supports batch processing, multiple captioning styles, and includes built-in caching for efficient workflows."
 version = "1.0.0"
 license = "LICENSE"
 
